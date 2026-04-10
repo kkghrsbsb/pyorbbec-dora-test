@@ -1,0 +1,19 @@
+nodes:
+  - id: orbbec
+    path: dora-pyorbbecksdk/dora_pyorbbecksdk/main.py
+    inputs:
+      tick: dora/timer/millis/33
+    outputs:
+      - image
+      - depth
+      - image_depth
+
+  - id: rerun
+    path: rerun_node.py
+    inputs:
+      image: orbbec/image
+      depth: orbbec/depth
+      image_depth: orbbec/image_depth
+    env:
+      OPERATING_MODE: SPAWN
+      RERUN_MEMORY_LIMIT: 25%

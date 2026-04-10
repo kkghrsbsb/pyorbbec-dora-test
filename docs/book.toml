@@ -1,0 +1,7 @@
+[book]
+title = "pyorbbec-dora-test"
+authors = ["kkghrsbsb"]
+language = "en"
+
+[output.html]
+git-repository-url = ""
